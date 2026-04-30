@@ -12,29 +12,29 @@
     "setup-contentful": "node --no-warnings scripts/setup.mjs"
   },
   "dependencies": {
-    "@contentful/rich-text-react-renderer": "^16.1.6",
-    "contentful": "^11.10.2",
+    "@contentful/rich-text-react-renderer": "^16.2.1",
+    "contentful": "^11.12.1",
     "next": "latest",
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3",
-    "redis": "^5.10.0"
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "redis": "^5.12.1"
   },
   "devDependencies": {
-    "@clack/prompts": "^0.11.0",
-    "@contentful/rich-text-types": "^17.2.5",
-    "@tailwindcss/postcss": "^4.1.18",
-    "@types/node": "^24.10.9",
-    "@types/react": "^19.2.9",
+    "@clack/prompts": "^1.3.0",
+    "@contentful/rich-text-types": "^17.2.7",
+    "@tailwindcss/postcss": "^4.2.4",
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "babel-plugin-react-compiler": "^1.0.0",
-    "contentful-management": "^11.68.0",
-    "dotenv": "^17.2.3",
-    "eslint": "^9.39.2",
+    "contentful-management": "^12.3.2",
+    "dotenv": "^17.4.2",
+    "eslint": "^9.39.4",
     "eslint-config-next": "latest",
     "eslint-config-prettier": "^10.1.8",
-    "prettier": "^3.8.1",
-    "prettier-plugin-tailwindcss": "^0.7.2",
-    "tailwindcss": "^4.1.18",
+    "prettier": "^3.8.3",
+    "prettier-plugin-tailwindcss": "^0.8.0",
+    "tailwindcss": "^4.2.4",
     "typescript": "^5.9.3"
   }
 }
